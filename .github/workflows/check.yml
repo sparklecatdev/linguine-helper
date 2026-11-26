@@ -17,6 +17,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libdbus-1-dev libglib2.0-dev pkg-config
+          python -m pip install dbus-python
       - run: python -m pip install -r requirements.txt pytest
       - run: python -m compileall -q capture.py desktop_backend.py engine.py helper.py vision.py
       - run: python -c "import vision; assert len(vision.CATALOG['fish']) == 116; vision.FishingVision()"
