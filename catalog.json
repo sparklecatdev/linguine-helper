@@ -1,0 +1,3626 @@
+{
+  "fish": [
+    {
+      "name": "Fish",
+      "rarity": "C",
+      "price": 10,
+      "np": 11,
+      "img": "res://Fish/Fish1.png",
+      "where": "A5",
+      "id": 0
+    },
+    {
+      "name": "Gold Fish",
+      "rarity": "UR",
+      "price": 35,
+      "np": 123,
+      "img": "res://Fish/Fish2.png",
+      "id": 1
+    },
+    {
+      "name": "Orange Fish",
+      "rarity": "UC",
+      "price": 15,
+      "np": 27,
+      "img": "res://Fish/Fish3.png",
+      "where": "A2",
+      "id": 2
+    },
+    {
+      "name": "Red Fish",
+      "rarity": "R",
+      "price": 23,
+      "np": 57,
+      "img": "res://Fish/Fish4.png",
+      "id": 3
+    },
+    {
+      "name": "Galaxy Fish",
+      "rarity": "L",
+      "price": 50,
+      "np": 177,
+      "img": "res://Fish/Fish5.png",
+      "id": 4
+    },
+    {
+      "name": "Purple Fish",
+      "rarity": "UC",
+      "price": 18,
+      "np": 32,
+      "img": "res://Fish/Fish6.png",
+      "where": "A1",
+      "id": 5
+    },
+    {
+      "name": "Void Fish",
+      "rarity": "L",
+      "price": 85,
+      "np": 158,
+      "img": "res://Fish/Fish7.png",
+      "id": 6
+    },
+    {
+      "name": "Rainbow Trout",
+      "rarity": "UC",
+      "price": 22,
+      "np": 41,
+      "img": "res://Fish/Fish8.png",
+      "where": "A6",
+      "id": 7
+    },
+    {
+      "name": "Void Rainbow Trout",
+      "rarity": "L",
+      "price": 100,
+      "np": 165,
+      "img": "res://Fish/Fish9.png",
+      "id": 8
+    },
+    {
+      "name": "Enchanted Rainbow Trout",
+      "rarity": "UR",
+      "price": 60,
+      "np": 132,
+      "img": "res://Fish/Fish10.png",
+      "id": 9
+    },
+    {
+      "name": "Trout",
+      "rarity": "C",
+      "price": 12,
+      "np": 14,
+      "img": "res://Fish/Fish11.png",
+      "where": "A7",
+      "id": 10
+    },
+    {
+      "name": "Super Trout",
+      "rarity": "UR",
+      "price": 55,
+      "np": 137,
+      "img": "res://Fish/Fish12.png",
+      "id": 11
+    },
+    {
+      "name": "Blood Trout",
+      "rarity": "R",
+      "price": 35,
+      "np": 51,
+      "img": "res://Fish/Fish13.png",
+      "id": 12
+    },
+    {
+      "name": "Golden Trout",
+      "rarity": "R",
+      "price": 42,
+      "np": 78,
+      "img": "res://Fish/Fish14.png",
+      "id": 13
+    },
+    {
+      "name": "Silver Golden Trout",
+      "rarity": "R",
+      "price": 48,
+      "np": 87,
+      "img": "res://Fish/Fish15.png",
+      "id": 14
+    },
+    {
+      "name": "River Trout",
+      "rarity": "C",
+      "price": 18,
+      "np": 15,
+      "img": "res://Fish/Fish16.png",
+      "where": "lake",
+      "id": 15
+    },
+    {
+      "name": "Electric River Trout",
+      "rarity": "UR",
+      "price": 70,
+      "np": 102,
+      "img": "res://Fish/Fish17.png",
+      "where": "lake",
+      "id": 16
+    },
+    {
+      "name": "Electric River Trout (Full Power)",
+      "rarity": "L",
+      "price": 150,
+      "np": 147,
+      "img": "res://Fish/Fish18.png",
+      "where": "lake",
+      "id": 17
+    },
+    {
+      "name": "Lahontan Cutthroat Trout",
+      "rarity": "UC",
+      "price": 25,
+      "np": 38,
+      "img": "res://Fish/Fish19.png",
+      "where": "A5",
+      "id": 18
+    },
+    {
+      "name": "Purple Lahontan Cutthroat Trout",
+      "rarity": "R",
+      "price": 40,
+      "np": 68,
+      "img": "res://Fish/Fish20.png",
+      "id": 19
+    },
+    {
+      "name": "Koi Fish",
+      "rarity": "UC",
+      "price": 20,
+      "np": 33,
+      "img": "res://Fish/Fish21.png",
+      "where": "A6",
+      "id": 20
+    },
+    {
+      "name": "Sunset Koi Fish",
+      "rarity": "UR",
+      "price": 65,
+      "np": 129,
+      "img": "res://Fish/Fish22.png",
+      "id": 21
+    },
+    {
+      "name": "Midnight Koi Fish",
+      "rarity": "R",
+      "price": 45,
+      "np": 72,
+      "img": "res://Fish/Fish23.png",
+      "id": 22
+    },
+    {
+      "name": "Golden Fish",
+      "rarity": "L",
+      "price": 110,
+      "np": 203,
+      "img": "res://Fish/Fish24.png",
+      "id": 23
+    },
+    {
+      "name": "Rose Gold Fish",
+      "rarity": "L",
+      "price": 140,
+      "np": 225,
+      "img": "res://Fish/Fish25.png",
+      "id": 24
+    },
+    {
+      "name": "Metal Fish",
+      "rarity": "UR",
+      "price": 80,
+      "np": 105,
+      "img": "res://Fish/Fish26.png",
+      "id": 25
+    },
+    {
+      "name": "Tuna Fish",
+      "rarity": "C",
+      "price": 20,
+      "np": 15,
+      "img": "res://Fish/Fish27.png",
+      "where": "A2",
+      "id": 26
+    },
+    {
+      "name": "Evil Scary Tuna Fish",
+      "rarity": "R",
+      "price": 38,
+      "np": 50,
+      "img": "res://Fish/Fish28.png",
+      "id": 27
+    },
+    {
+      "name": "Blood Tuna Fish",
+      "rarity": "R",
+      "price": 50,
+      "np": 54,
+      "img": "res://Fish/Fish29.png",
+      "id": 28
+    },
+    {
+      "name": "Jack Fish",
+      "rarity": "L",
+      "price": 120,
+      "np": 173,
+      "img": "res://Fish/Fish30.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 29
+    },
+    {
+      "name": "Green Sports Car",
+      "rarity": "UR",
+      "price": 45,
+      "np": 101,
+      "img": "res://Fish/Fish31.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 30
+    },
+    {
+      "name": "Blue Sports Car",
+      "rarity": "UR",
+      "price": 55,
+      "np": 107,
+      "img": "res://Fish/Fish32.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 31
+    },
+    {
+      "name": "Purple Sports Car",
+      "rarity": "UR",
+      "price": 65,
+      "np": 113,
+      "img": "res://Fish/Fish33.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 32
+    },
+    {
+      "name": "Pink Sports Car",
+      "rarity": "UR",
+      "price": 75,
+      "np": 119,
+      "img": "res://Fish/Fish34.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 33
+    },
+    {
+      "name": "Rainbow Sports Car",
+      "rarity": "UR",
+      "price": 90,
+      "np": 126,
+      "img": "res://Fish/Fish35.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 34
+    },
+    {
+      "name": "Green Helicopter",
+      "rarity": "R",
+      "price": 32,
+      "np": 60,
+      "img": "res://Fish/Fish36.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 35
+    },
+    {
+      "name": "Blue Helicopter",
+      "rarity": "R",
+      "price": 38,
+      "np": 66,
+      "img": "res://Fish/Fish37.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 36
+    },
+    {
+      "name": "Pink Helicopter",
+      "rarity": "R",
+      "price": 45,
+      "np": 72,
+      "img": "res://Fish/Fish38.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 37
+    },
+    {
+      "name": "Linguine",
+      "rarity": "R",
+      "price": 50,
+      "np": 0,
+      "img": "res://Fish/Fish39.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 38
+    },
+    {
+      "name": "Metal Water Bottle",
+      "rarity": "UC",
+      "price": 30,
+      "np": 21,
+      "img": "res://Fish/Fish40.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 39
+    },
+    {
+      "name": "Left Foot Red High Heel Shoe",
+      "rarity": "UC",
+      "price": 35,
+      "np": 18,
+      "img": "res://Fish/Fish41.png",
+      "where": "coldlake",
+      "id": 40
+    },
+    {
+      "name": "Brody Fish",
+      "rarity": "L",
+      "price": 160,
+      "np": 240,
+      "img": "res://Fish/Fish42.png",
+      "where": "coldlake",
+      "large": true,
+      "id": 41
+    },
+    {
+      "name": "Coral Monster Fish",
+      "rarity": "L",
+      "price": 130,
+      "np": 188,
+      "img": "res://Fish/Fish43.png",
+      "where": "A4",
+      "large": true,
+      "id": 42
+    },
+    {
+      "name": "Guppy",
+      "rarity": "L",
+      "price": 75,
+      "np": 150,
+      "img": "res://Fish/Fish44.png",
+      "large": true,
+      "id": 43
+    },
+    {
+      "name": "Blue Jellyfish",
+      "rarity": "UR",
+      "price": 85,
+      "np": 117,
+      "img": "res://Fish/Fish45.png",
+      "where": "A3",
+      "id": 44
+    },
+    {
+      "name": "Purple Jellyfish",
+      "rarity": "UR",
+      "price": 60,
+      "np": 110,
+      "img": "res://Fish/Fish46.png",
+      "id": 45
+    },
+    {
+      "name": "Green Jellyfish",
+      "rarity": "R",
+      "price": 40,
+      "np": 53,
+      "img": "res://Fish/Fish47.png",
+      "id": 46
+    },
+    {
+      "name": "Great White Shark",
+      "rarity": "UR",
+      "price": 75,
+      "np": 135,
+      "img": "res://Fish/Fish48.png",
+      "large": true,
+      "id": 47
+    },
+    {
+      "name": "Great Rainbow Shark",
+      "rarity": "L",
+      "price": 150,
+      "np": 218,
+      "img": "res://Fish/Fish49.png",
+      "large": true,
+      "id": 48
+    },
+    {
+      "name": "Purple Butterflyfish",
+      "rarity": "UC",
+      "price": 20,
+      "np": 30,
+      "img": "res://Fish/Fish50.png",
+      "where": "A2",
+      "id": 49
+    },
+    {
+      "name": "Blue Butterflyfish",
+      "rarity": "UC",
+      "price": 22,
+      "np": 33,
+      "img": "res://Fish/Fish51.png",
+      "id": 50
+    },
+    {
+      "name": "Teal Butterflyfish",
+      "rarity": "UC",
+      "price": 25,
+      "np": 36,
+      "img": "res://Fish/Fish52.png",
+      "id": 51
+    },
+    {
+      "name": "Green Butterflyfish",
+      "rarity": "UC",
+      "price": 28,
+      "np": 39,
+      "img": "res://Fish/Fish53.png",
+      "id": 52
+    },
+    {
+      "name": "Barracuda",
+      "rarity": "R",
+      "price": 32,
+      "np": 83,
+      "img": "res://Fish/Fish54.png",
+      "where": "A1",
+      "id": 53
+    },
+    {
+      "name": "Nightmare Barracuda",
+      "rarity": "UR",
+      "price": 80,
+      "np": 101,
+      "img": "res://Fish/Fish55.png",
+      "where": "A3",
+      "id": 54
+    },
+    {
+      "name": "Bream Fish",
+      "rarity": "C",
+      "price": 10,
+      "np": 12,
+      "img": "res://Fish/Fish56.png",
+      "id": 55
+    },
+    {
+      "name": "Red Bream Fish",
+      "rarity": "C",
+      "price": 12,
+      "np": 12,
+      "img": "res://Fish/Fish57.png",
+      "id": 56
+    },
+    {
+      "name": "Pink Bream Fish",
+      "rarity": "C",
+      "price": 14,
+      "np": 14,
+      "img": "res://Fish/Fish58.png",
+      "id": 57
+    },
+    {
+      "name": "Purple Bream Fish",
+      "rarity": "C",
+      "price": 16,
+      "np": 14,
+      "img": "res://Fish/Fish59.png",
+      "id": 58
+    },
+    {
+      "name": "Clownfish",
+      "rarity": "C",
+      "price": 18,
+      "np": 9,
+      "img": "res://Fish/Fish60.png",
+      "where": "A4",
+      "id": 59
+    },
+    {
+      "name": "Orange Gorbfish",
+      "rarity": "C",
+      "price": 15,
+      "np": 11,
+      "img": "res://Fish/Fish61.png",
+      "id": 60
+    },
+    {
+      "name": "Red Gorbfish",
+      "rarity": "C",
+      "price": 17,
+      "np": 12,
+      "img": "res://Fish/Fish62.png",
+      "id": 61
+    },
+    {
+      "name": "Pink Gorbfish",
+      "rarity": "C",
+      "price": 19,
+      "np": 12,
+      "img": "res://Fish/Fish63.png",
+      "id": 62
+    },
+    {
+      "name": "Purple Gorbfish",
+      "rarity": "C",
+      "price": 21,
+      "np": 14,
+      "img": "res://Fish/Fish64.png",
+      "id": 63
+    },
+    {
+      "name": "Blue Gorbfish",
+      "rarity": "C",
+      "price": 23,
+      "np": 15,
+      "img": "res://Fish/Fish65.png",
+      "id": 64
+    },
+    {
+      "name": "Comic Gorbfish",
+      "rarity": "R",
+      "price": 35,
+      "np": 54,
+      "img": "res://Fish/Fish66.png",
+      "where": "A2",
+      "id": 65
+    },
+    {
+      "name": "Low-Poly Fish",
+      "rarity": "R",
+      "price": 30,
+      "np": 48,
+      "img": "res://Fish/Fish67.png",
+      "id": 66
+    },
+    {
+      "name": "Green Low-Poly Fish",
+      "rarity": "R",
+      "price": 35,
+      "np": 57,
+      "img": "res://Fish/Fish68.png",
+      "id": 67
+    },
+    {
+      "name": "Purple Low-Poly Fish",
+      "rarity": "R",
+      "price": 40,
+      "np": 65,
+      "img": "res://Fish/Fish69.png",
+      "id": 68
+    },
+    {
+      "name": "Red-Finned Fish",
+      "rarity": "UC",
+      "price": 18,
+      "np": 24,
+      "img": "res://Fish/Fish70.png",
+      "id": 69
+    },
+    {
+      "name": "Blue-Finned Fish",
+      "rarity": "UC",
+      "price": 22,
+      "np": 30,
+      "img": "res://Fish/Fish71.png",
+      "id": 70
+    },
+    {
+      "name": "Comic Fish",
+      "rarity": "R",
+      "price": 45,
+      "np": 68,
+      "img": "res://Fish/Fish72.png",
+      "id": 71
+    },
+    {
+      "name": "Completely Normal Fish",
+      "rarity": "L",
+      "price": 90,
+      "np": 144,
+      "img": "res://Fish/Fish73.png",
+      "where": "A7",
+      "id": 72
+    },
+    {
+      "name": "Pixel Fish",
+      "rarity": "R",
+      "price": 38,
+      "np": 60,
+      "img": "res://Fish/Fish74.png",
+      "id": 73
+    },
+    {
+      "name": "Flobfish",
+      "rarity": "UR",
+      "price": 50,
+      "np": 120,
+      "img": "res://Fish/Fish75.png",
+      "where": "A1",
+      "id": 74
+    },
+    {
+      "name": "Enchanted Flobfish",
+      "rarity": "UR",
+      "price": 70,
+      "np": 138,
+      "img": "res://Fish/Fish76.png",
+      "id": 75
+    },
+    {
+      "name": "Sword Fish",
+      "rarity": "UR",
+      "price": 80,
+      "np": 128,
+      "img": "res://Fish/Fish77.png",
+      "large": true,
+      "id": 76
+    },
+    {
+      "name": "Light Blue Sword Fish",
+      "rarity": "UR",
+      "price": 90,
+      "np": 132,
+      "img": "res://Fish/Fish78.png",
+      "large": true,
+      "id": 77
+    },
+    {
+      "name": "Sunset Sword Fish",
+      "rarity": "L",
+      "price": 120,
+      "np": 188,
+      "img": "res://Fish/Fish79.png",
+      "large": true,
+      "id": 78
+    },
+    {
+      "name": "Sunrise Sword Fish",
+      "rarity": "L",
+      "price": 130,
+      "np": 203,
+      "img": "res://Fish/Fish80.png",
+      "large": true,
+      "id": 79
+    },
+    {
+      "name": "Pure Poison Sword Fish",
+      "rarity": "L",
+      "price": 160,
+      "np": 144,
+      "img": "res://Fish/Fish81.png",
+      "large": true,
+      "id": 80
+    },
+    {
+      "name": "Cool Red Fish",
+      "rarity": "UC",
+      "price": 20,
+      "np": 26,
+      "img": "res://Fish/Fish82.png",
+      "id": 81
+    },
+    {
+      "name": "Cool Pink Fish",
+      "rarity": "UC",
+      "price": 22,
+      "np": 29,
+      "img": "res://Fish/Fish83.png",
+      "id": 82
+    },
+    {
+      "name": "Cool Purple Fish",
+      "rarity": "R",
+      "price": 35,
+      "np": 56,
+      "img": "res://Fish/Fish84.png",
+      "id": 83
+    },
+    {
+      "name": "Cool Midnight Blue Fish",
+      "rarity": "R",
+      "price": 45,
+      "np": 63,
+      "img": "res://Fish/Fish85.png",
+      "id": 84
+    },
+    {
+      "name": "Cool Blue Fish",
+      "rarity": "UC",
+      "price": 24,
+      "np": 33,
+      "img": "res://Fish/Fish86.png",
+      "id": 85
+    },
+    {
+      "name": "Cool Cyan Fish",
+      "rarity": "UC",
+      "price": 26,
+      "np": 36,
+      "img": "res://Fish/Fish87.png",
+      "id": 86
+    },
+    {
+      "name": "Cool Light Teal Fish",
+      "rarity": "UC",
+      "price": 28,
+      "np": 38,
+      "img": "res://Fish/Fish88.png",
+      "id": 87
+    },
+    {
+      "name": "Cool Green Fish",
+      "rarity": "UC",
+      "price": 30,
+      "np": 42,
+      "img": "res://Fish/Fish89.png",
+      "id": 88
+    },
+    {
+      "name": "Ugly Fish",
+      "rarity": "C",
+      "price": 10,
+      "np": 8,
+      "img": "res://Fish/Fish90.png",
+      "where": "A5",
+      "id": 89
+    },
+    {
+      "name": "Ugly Yellow Fish",
+      "rarity": "C",
+      "price": 12,
+      "np": 6,
+      "img": "res://Fish/Fish91.png",
+      "id": 90
+    },
+    {
+      "name": "Cool Orange Fish",
+      "rarity": "C",
+      "price": 15,
+      "np": 11,
+      "img": "res://Fish/Fish92.png",
+      "id": 91
+    },
+    {
+      "name": "Gobgorbableenieflob Fish",
+      "rarity": "C",
+      "price": 18,
+      "np": 9,
+      "img": "res://Fish/Fish93.png",
+      "id": 92
+    },
+    {
+      "name": "Orange Gobgorbableenieflob Fish",
+      "rarity": "C",
+      "price": 20,
+      "np": 11,
+      "img": "res://Fish/Fish94.png",
+      "id": 93
+    },
+    {
+      "name": "Red Gobgorbableenieflob Fish",
+      "rarity": "C",
+      "price": 22,
+      "np": 12,
+      "img": "res://Fish/Fish95.png",
+      "id": 94
+    },
+    {
+      "name": "Pink Gobgorbableenieflob Fish",
+      "rarity": "C",
+      "price": 24,
+      "np": 12,
+      "img": "res://Fish/Fish96.png",
+      "id": 95
+    },
+    {
+      "name": "Purple Gobgorbableenieflob Fish",
+      "rarity": "C",
+      "price": 26,
+      "np": 14,
+      "img": "res://Fish/Fish97.png",
+      "id": 96
+    },
+    {
+      "name": "Blue Gobgorbableenieflob Fish",
+      "rarity": "C",
+      "price": 28,
+      "np": 14,
+      "img": "res://Fish/Fish98.png",
+      "id": 97
+    },
+    {
+      "name": "Radioactive Gobgorbableenieflob Fish",
+      "rarity": "UR",
+      "price": 75,
+      "np": 99,
+      "img": "res://Fish/Fish99.png",
+      "id": 98
+    },
+    {
+      "name": "Smorglefish",
+      "rarity": "R",
+      "price": 40,
+      "np": 75,
+      "img": "res://Fish/Fish100.png",
+      "where": "A4",
+      "id": 99
+    },
+    {
+      "name": "Pencil Fish",
+      "rarity": "C",
+      "price": 15,
+      "np": 5,
+      "img": "res://Fish/Fish101.png",
+      "where": "A6",
+      "id": 100
+    },
+    {
+      "name": "Pixel Pencil Fish",
+      "rarity": "R",
+      "price": 35,
+      "np": 47,
+      "img": "res://Fish/Fish102.png",
+      "id": 101
+    },
+    {
+      "name": "Orange-ish Yellow Dudefish",
+      "rarity": "UC",
+      "price": 24,
+      "np": 35,
+      "img": "res://Fish/Fish103.png",
+      "where": "B1D2",
+      "id": 102
+    },
+    {
+      "name": "Yellow Dudefish",
+      "rarity": "UC",
+      "price": 25,
+      "np": 36,
+      "img": "res://Fish/Fish104.png",
+      "where": "C1D2",
+      "id": 103
+    },
+    {
+      "name": "Green Dudefish",
+      "rarity": "UC",
+      "price": 20,
+      "np": 30,
+      "img": "res://Fish/Fish105.png",
+      "where": "A5C1",
+      "id": 104
+    },
+    {
+      "name": "Very Green Dudefish",
+      "rarity": "UC",
+      "price": 21,
+      "np": 31,
+      "img": "res://Fish/Fish106.png",
+      "where": "A6B3",
+      "id": 105
+    },
+    {
+      "name": "Teal Dudefish",
+      "rarity": "UC",
+      "price": 22,
+      "np": 33,
+      "img": "res://Fish/Fish107.png",
+      "where": "B2C2",
+      "id": 106
+    },
+    {
+      "name": "Cyan Dudefish",
+      "rarity": "UC",
+      "price": 22,
+      "np": 32,
+      "img": "res://Fish/Fish108.png",
+      "where": "A4C1",
+      "id": 107
+    },
+    {
+      "name": "Light Blue Dudefish",
+      "rarity": "UC",
+      "price": 19,
+      "np": 28,
+      "img": "res://Fish/Fish109.png",
+      "where": "B4D1",
+      "id": 108
+    },
+    {
+      "name": "Blue Dudefish",
+      "rarity": "UC",
+      "price": 21,
+      "np": 30,
+      "img": "res://Fish/Fish110.png",
+      "where": "A3C2",
+      "id": 109
+    },
+    {
+      "name": "Dark Blue Dudefish",
+      "rarity": "UC",
+      "price": 28,
+      "np": 40,
+      "img": "res://Fish/Fish111.png",
+      "where": "A4C3",
+      "id": 110
+    },
+    {
+      "name": "Dark Purple Dudefish",
+      "rarity": "UC",
+      "price": 30,
+      "np": 42,
+      "img": "res://Fish/Fish112.png",
+      "where": "A7C3",
+      "id": 111
+    },
+    {
+      "name": "Light Purple Dudefish",
+      "rarity": "UC",
+      "price": 22,
+      "np": 31,
+      "img": "res://Fish/Fish113.png",
+      "where": "A6C2",
+      "id": 112
+    },
+    {
+      "name": "Pink Dudefish",
+      "rarity": "UC",
+      "price": 18,
+      "np": 26,
+      "img": "res://Fish/Fish114.png",
+      "where": "B3C1",
+      "id": 113
+    },
+    {
+      "name": "Orange Dudefish",
+      "rarity": "UC",
+      "price": 25,
+      "np": 37,
+      "img": "res://Fish/Fish115.png",
+      "where": "A4B1",
+      "id": 114
+    },
+    {
+      "name": "Fish i drew",
+      "rarity": "R",
+      "price": 50,
+      "np": 10,
+      "img": "res://Fish/Fish116.png",
+      "where": "spot:Lake Trofie",
+      "secret": true,
+      "id": 115
+    }
+  ],
+  "skins": [
+    "Default Linguine",
+    "Linguine With Sunglasses",
+    "Linguine With A Fedora",
+    "Linguine With Headphones",
+    "Linguine With A Gold Chain",
+    "Linguine With A Top Hat",
+    "Linguine With An Ushanka",
+    "Linguine With A Cowboy Hat",
+    "Linguine With A Silver Chain",
+    "Linguine With A Vintage Top Hat",
+    "Linguine With A Grey Beanie",
+    "Linguine With A Light Blue Beanie",
+    "Linguine With A Purple Beanie",
+    "Linguine With A Cyan Top Hat",
+    "Linguine With A Blue Top Hat",
+    "Linguine With A Dark Blue Top Hat",
+    "Linguine With A Light Green Top Hat",
+    "Linguine With An Orange Top Hat",
+    "Linguine With A Purple Top Hat",
+    "Linguine With A Pink Top Hat",
+    "Linguine With A Pure Black Top Hat",
+    "Linguine With A Black And White Top Hat",
+    "Linguine With An Expensive Top Hat",
+    "Linguine With A Blue Bucket Hat",
+    "Linguine With A Purple Bucket Hat",
+    "Linguine With A Green Bucket Hat",
+    "Linguine With A Grey Bucket Hat",
+    "Linguine With Weird Blue Eyes",
+    "Linguine With Nerd Glasses",
+    "Linguine (Low Poly)",
+    "Linguine (Shadow Form)",
+    "Linguine (Ghost Form)",
+    "Linguine (Melted)",
+    "Linguine (3 Eyed Form)",
+    "Linguine (Flipped)",
+    "Linguine (Small Face)",
+    "Linguine (Big Eyes)",
+    "Linguine (Rectangle)",
+    "Linguine (GALAXY)",
+    "Linguine (VOID GALAXY)",
+    "Linguine With A Sailor Hat",
+    "Linguine With A Steampunk Hat",
+    "Linguine With A Steampunk Tophat",
+    "Linguine With An Explorer Hat",
+    "Linguine With A Hard Hat",
+    "Linguine With A Blue Cap",
+    "Linguine With A Cyan Cap",
+    "Linguine With A Lime Green Cap",
+    "Linguine With A Pink Cap",
+    "Linguine With A Purple Cap",
+    "Linguine With A Grey Cap",
+    "Linguine With A Black Cap",
+    "Linguine With A White Cap",
+    "Linguine With A Graduation Hat",
+    "Linguine With A Motorcycle Helmet",
+    "Linguine With Glowing White Eyes",
+    "Linguine With Evil Red Eyes",
+    "Linguine With Glowing Black Eyes",
+    "Linguine With Samurai Helmet",
+    "Linguine (Super Linguine 1)",
+    "Linguine (Super Linguine God)",
+    "Linguine (Super Linguine Blue)",
+    "Linguine (Mastered Linguine Instinct)",
+    "Linguine (Large Ears)",
+    "Linguine (Three Ears)",
+    "Linguine (Six Ears)",
+    "Linguine (Twelve Ears)",
+    "Linguine (Far Apart Eyes)",
+    "Linguine With Purple Glasses",
+    "Linguine With Blue Glasses",
+    "Linguine With Cyan Glasses",
+    "Linguine With Green Glasses",
+    "Linguine With Red Glasses",
+    "Linguine With Pink Glasses",
+    "Linguine With Grey Glasses",
+    "Linguine With Black Glasses",
+    "Linguine With A Viking Helmet",
+    "Linguine With A Bronze Viking Helmet",
+    "Linguine With A Gold Viking Helmet",
+    "Linguine (Upside-Down Face)",
+    "Linguine (Egg)",
+    "Linguine but it's just his face",
+    "Linguine With A Ruby Gold Crown",
+    "Linguine With A Pink Topaz Gold Crown",
+    "Linguine With A Pink Topaz Diamond Crown",
+    "Linguine With A Ruby Diamond Crown",
+    "Linguine With An Orange Sapphire Gold Crown",
+    "Linguine With An Orange Sapphire Diamond Crown",
+    "Linguine With An Emerald Gold Crown",
+    "Linguine With An Emerald Diamond Crown",
+    "Linguine With An Aquamarine Gold Crown",
+    "Linguine With An Aquamarine Diamond Crown",
+    "Linguine With A Sapphire Gold Crown",
+    "Linguine With A Sapphire Diamond Crown",
+    "Linguine With An Amethyst Gold Crown",
+    "Linguine With An Amethyst Diamond Crown",
+    "Linguine With A Pink Spinel Gold Crown",
+    "Linguine With A Pink Spinel Diamond Crown",
+    "Linguine With A Black Sapphire Gold Crown",
+    "Linguine With A Black Sapphire Diamond Crown",
+    "Linguine With A Red Scarf",
+    "Linguine With An Orange Scarf",
+    "Linguine With An Ugly Yellow Scarf",
+    "Linguine With A Lime Green Scarf",
+    "Linguine With A Green Scarf",
+    "Linguine With A Cyan Scarf",
+    "Linguine With A Dark Blue Scarf",
+    "Linguine With A Blue Scarf",
+    "Linguine With A Dark Purple Scarf",
+    "Linguine With A Purple Scarf",
+    "Linguine With A True Red Scarf",
+    "Linguine With A Grey Scarf",
+    "Linguine With A Red Fall Scarf",
+    "Linguine With An Orange Fall Scarf",
+    "Linguine (Snowman)",
+    "Linguine With A Tiedye Scarf",
+    "Linguine With Antlers",
+    "Linguine The Red-Nosed Reindeer",
+    "Linguine With A Purple Flower Crown",
+    "Linguine With A Pink Flower Crown",
+    "Linguine With A Blue Flower Crown",
+    "Linguine With A Rose Flower Crown",
+    "Linguine With A Yellow Flower Crown",
+    "Linguine With A Pink Lei",
+    "Linguine With A Purple Lei",
+    "Linguine With A Dark Blue Lei",
+    "Linguine With A Blue Lei",
+    "Linguine With A Rose Lei",
+    "Linguine With A Lei And Flower Crown",
+    "Linguine (Tropical)",
+    "Linguine With A Colonial Wig",
+    "Linguine (Angel)",
+    "Linguine (Fat And Stupid)",
+    "Linguine With A Blue And Gold Party Hat",
+    "Linguine With A Light Blue And Gold Party Hat",
+    "Linguine With A Dark Blue And Gold Party Hat",
+    "Linguine With A Purple And Gold Party Hat",
+    "Linguine With A Pink And Gold Party Hat",
+    "Linguine With A Hot Pink And Gold Party Hat",
+    "Linguine With A Hot Pink Party Hat",
+    "Linguine With A Red And Gold Party Hat",
+    "Linguine With An Orange And Gold Party Hat",
+    "Linguine With A Yellow And Gold Party Hat",
+    "Linguine With A Teal And Gold Party Hat",
+    "Linguine With A Light Green And Gold Party Hat",
+    "Linguine With A Green And Gold Party Hat",
+    "Linguine With A White And Gold Party Hat",
+    "Linguine With A Black And Gold Party Hat",
+    "Linguine With A Blue And Red Party Hat",
+    "Linguine With A Dark Blue And Red Party Hat",
+    "Linguine With A Purple And Red Party Hat",
+    "Linguine With A Pink And Red Party Hat",
+    "Linguine With A Teal And Red Party Hat",
+    "Linguine With A Light Green And Red Party Hat",
+    "Linguine With A Light Blue And Red Party Hat",
+    "Linguine With A Red And Pink Party Hat",
+    "Linguine With An Orange And Pink Party Hat",
+    "Linguine With A Yellow And Pink Party Hat",
+    "Linguine With A Green And Pink Party Hat",
+    "Linguine With A White And Pink Party Hat",
+    "Linguine With A Black And Pink Party Hat",
+    "Linguine With Scuba Gear",
+    "Linguine With Blue Scuba Gear",
+    "Linguine With Purple Scuba Gear",
+    "Linguine With Gold Scuba Gear",
+    "Linguine With Grey Scuba Gear",
+    "Linguine With Scuba Goggles",
+    "Linguine With Blue Scuba Goggles",
+    "Linguine With Purple Scuba Goggles",
+    "Linguine With Grey Scuba Goggles",
+    "Linguine With Gold Scuba Goggles",
+    "Linguine (Cheeseburger)",
+    "Linguine (Tired)",
+    "Linguine (Original Photo)",
+    "Linguine (Skateboard with Red Wheels)",
+    "Linguine (Skateboard with Orange Wheels)",
+    "Linguine (Skateboard with Green Wheels)",
+    "Linguine (Skateboard with Blue Wheels)",
+    "Linguine (Skateboard with Light Blue Wheels)",
+    "Linguine (Skateboard)",
+    "Linguine (Golden Skateboard)",
+    "Linguine (Demon)",
+    "Linguine (Weird Eyes)",
+    "Linguine (Samurai Bandana)",
+    "Linguine Samurai (Dual Katanas)",
+    "Linguine Samurai With A Katana",
+    "Linguine (Dual Katanas)",
+    "Linguine With A Katana",
+    "Linguine With A Diamond Chain",
+    "Linguine With A Large Gold Chain",
+    "Linguine With A Lot Of Gold Chains",
+    "Linguine With A Lot Of Silver Chains",
+    "Linguine (Squished Face)",
+    "Linguine (Tomato)",
+    "Linguine (Owl)",
+    "Linguine With A Mustache",
+    "Linguine With A Mustache And An Old Tophat",
+    "Linguine With An Old Tophat",
+    "Linguine With A Salakot",
+    "Linguine With A Blue Visor",
+    "Linguine With A Dark Blue Visor",
+    "Linguine With A Purple Visor",
+    "Linguine With A Light Purple Visor",
+    "Linguine With A Pink Visor",
+    "Linguine With A Bright Pink Visor",
+    "Linguine With A Light Red Visor",
+    "Linguine With A Red Visor",
+    "Linguine With A Dark Orange Visor",
+    "Linguine With An Orange Visor",
+    "Linguine With A Light Orange Visor",
+    "Linguine With A Yellow Visor",
+    "Linguine With A Bright Yellow Visor",
+    "Linguine With A Lime Green Visor",
+    "Linguine With A Light Green Visor",
+    "Linguine With A Green Visor",
+    "Linguine With A Teal Visor",
+    "Linguine With A Cyan Visor",
+    "Linguine With A Light Blue Visor",
+    "Linguine With A Blue Branded Visor",
+    "Linguine With A Dark Blue Branded Visor",
+    "Linguine With A Purple Branded Visor",
+    "Linguine With A Light Purple Branded Visor",
+    "Linguine With A Pink Branded Visor",
+    "Linguine With A Bright Pink Branded Visor",
+    "Linguine With A Light Red Branded Visor",
+    "Linguine With A Red Branded Visor",
+    "Linguine With A Dark Orange Branded Visor",
+    "Linguine With A Light Orange Branded Visor",
+    "Linguine With A Yellow Branded Visor",
+    "Linguine With A Bright Yellow Branded Visor",
+    "Linguine With A Lime Green Branded Visor",
+    "Linguine With A Light Green Branded Visor",
+    "Linguine With A Green Branded Visor",
+    "Linguine With A Teal Branded Visor",
+    "Linguine With A Cyan Branded Visor",
+    "Linguine With A Light Blue Branded Visor",
+    "Linguine With A White Visor",
+    "Linguine With A Grey Visor",
+    "Linguine With A Black Visor",
+    "Linguine With A White Branded Visor",
+    "Linguine With A Grey Branded Visor",
+    "Linguine With A Black Branded Visor",
+    "Linguine With A Dark Purple Branded Visor",
+    "Linguine With A Bright Red Branded Visor",
+    "Linguine With An Orange Branded Visor",
+    "Linguine (Silly)",
+    "Linguine (Silly + Big Eyes)",
+    "Linguine (Black Striped)",
+    "Linguine (Zebra)",
+    "Linguine (but i drew him in photoshop)",
+    "Linguine with sunglasses (but i drew him in photoshop)",
+    "Linguine (bizarre)",
+    "Linguine (very bizarre)",
+    "Linguine (rotated left)",
+    "Linguine (rotated right)",
+    "Linguine (analog horror)",
+    "Linguine (sketched)",
+    "Linguine but he's angry (sketched)",
+    "Linguine with small eyes (sketched)",
+    "Linguine with small angry eyes (sketched)",
+    "Linguine (big nose)",
+    "Linguine (base form)",
+    "Linguine (PIXEL ART)",
+    "Linguine with sunglasses (PIXEL ART)",
+    "Linguine with glasses (PIXEL ART)",
+    "Linguine-Cola (Classic)",
+    "Linguine-Cola (Lemon Lime)",
+    "Linguine-Cola (Blue Raspberry)",
+    "Linguine-Cola (Cherry)",
+    "Linguine-Cola (Green Apple)",
+    "Linguine-Cola (Orange)",
+    "Linguine-Cola (Fruit Blast)",
+    "Linguine (Pure Gold)",
+    "Linguine (Silver)",
+    "Linguine (Diamond)",
+    "Linguine (Bronze)",
+    "Linguine (Inverted)",
+    "Linguine With A Witch Hat",
+    "Linguine With A Purple Witch Hat",
+    "Linguine With An Apple On His Head",
+    "Linguine But He's Short",
+    "Linguine But He's Short And Has Glasses",
+    "Linguine But I Did Something Wrong In Photoshop",
+    "Linguine But He Has An Extra Leg",
+    "Linguine Stacked",
+    "Linguine With A Green Apple On His Head",
+    "Linguine With An Orange On His Head",
+    "Linguine With A Lemon On His Head",
+    "Linguine With A Lime On His Head",
+    "Linguine With A Dark Red Headband",
+    "Linguine With A Red Headband",
+    "Linguine With An Orange Headband",
+    "Linguine With A Yellow Headband",
+    "Linguine With A Lime Green Headband",
+    "Linguine With A Green Headband",
+    "Linguine With A Dark Green Headband",
+    "Linguine With A Teal Headband",
+    "Linguine With A Cyan Headband",
+    "Linguine With A Blue Headband",
+    "Linguine With A Dark Blue Headband",
+    "Linguine With A Purple Headband",
+    "Linguine With A Light Purple Headband",
+    "Linguine With A Pink Headband",
+    "Linguine With A Grey Headband",
+    "Linguine (Beans)",
+    "Linguine With Green Ski Goggles",
+    "Linguine With Cyan Ski Goggles",
+    "Linguine With Light Blue Ski Goggles",
+    "Linguine With Blue Ski Goggles",
+    "Linguine With Purple Ski Goggles",
+    "Linguine With Pink Ski Goggles",
+    "Linguine With Bright Pink Ski Goggles",
+    "Linguine With Red Ski Goggles",
+    "Linguine With Orange Ski Goggles",
+    "Linguine With Yellow Ski Goggles",
+    "Linguine With Grey Ski Goggles",
+    "Linguine With Old Plane Goggles",
+    "Linguine (Missing Texture)",
+    "Linguine (Chicken Tender)",
+    "Linguine (Blue Lightning)",
+    "Linguine (Yellow Lightning)",
+    "Linguine (Black Lightning)",
+    "Linguine (Triple Stack)",
+    "Linguine With A Weird Nose",
+    "Linguine With A Black Bowtie",
+    "Linguine With A Red Bowtie",
+    "Linguine With An Orange Bowtie",
+    "Linguine With A Light Green Bowtie",
+    "Linguine With A Green Bowtie",
+    "Linguine With A Dark Green Bowtie",
+    "Linguine With A Cyan Bowtie",
+    "Linguine With A Teal Bowtie",
+    "Linguine With A Blue Bowtie",
+    "Linguine With A Dark Blue Bowtie",
+    "Linguine With A Purple Bowtie",
+    "Linguine With A Dark Pink Bowtie",
+    "Linguine With A Pink Bowtie",
+    "Linguine With Gold Old Plane Goggles",
+    "Linguine (Motion Blur)",
+    "Linguine With A Purple Tie",
+    "Linguine With A Pink Tie",
+    "Linguine With A Red Tie",
+    "Linguine With An Orange Tie",
+    "Linguine With A Lime Green Tie",
+    "Linguine With A Green Tie",
+    "Linguine With A Teal Tie",
+    "Linguine With A Blue Tie",
+    "Linguine With A Dark Purple Tie",
+    "Linguine With A Dark Pink Tie",
+    "Linguine With A Light Pink Tie",
+    "Linguine With A Black Tie",
+    "Linguine (Steel)",
+    "Linguine (Bricks)",
+    "Linguine (Ice)",
+    "Linguine (Frozen Ice)",
+    "Linguine On Fire",
+    "Linguine (Completely On Fire)",
+    "Linguine (Tree)",
+    "Linguine (Fall Tree)",
+    "Linguine (Rainbow)",
+    "Linguine (Etched)",
+    "Linguine (Bronze Etched)",
+    "Linguine (Gold Etched)",
+    "Linguine With A Gold Medal",
+    "Linguine With A Bronze Medal",
+    "Linguine With A Silver Medal",
+    "Linguine (Sliced)",
+    "Linguine (Day 1 Reset Exclusive)",
+    "Linguine (Bug Catcher)",
+    "Linguine (Clown)",
+    "Linguine (Sundae)",
+    "Linguine (Contest Winner)",
+    "Linguine (Bad Time)",
+    "Linguine (blueberry)",
+    "Linguine (pineapple)",
+    "Linguine (strawberry)",
+    "Linguine (chad)",
+    "Linguine (super alien)",
+    "Linguine but he has too many legs",
+    "Linguine but he only has one eye",
+    "Linguine (Prince of all Linguines)",
+    "Linguine (Divine)",
+    "Linguine but he's a pickle",
+    "Linguine but he's a pillow",
+    "Linguine (Elementary School)",
+    "Linguine (Astronaut)",
+    "Linguine (Retro - Simple)",
+    "Linguine (Retro Pixelized)",
+    "Linguine (Retro)",
+    "Linguine (Linguitrio)",
+    "Linguine (Pixel - Simple)",
+    "Linguine (Military)",
+    "Linguine (Not sure what happened here)",
+    "Linguine (Winguine)",
+    "Linguine (Retro Green)",
+    "Linguine (Retro Red)",
+    "Linguine (White Socks)",
+    "Linguine (Light Blue Socks)",
+    "Linguine (Blue Socks)",
+    "Linguine (Dark Blue Socks)",
+    "Linguine (Purple Socks)",
+    "Linguine (Light Purple Socks)",
+    "Linguine (Pink Socks)",
+    "Linguine (Bright Pink Socks)",
+    "Linguine (Hot Pink Socks)",
+    "Linguine (Light Pink Socks)",
+    "Linguine (Orange Socks)",
+    "Linguine (Light Orange Socks)",
+    "Linguine (Yellow Socks)",
+    "Linguine (Green Socks)",
+    "Linguine (Extremely Short)",
+    "Linguine (10 Stacked)",
+    "Linguine (20 Stacked)",
+    "Linguine (Pure Money)",
+    "Linguine (Heart Eyes)",
+    "Linguine (Ice King)",
+    "Linguine (Ice Crown)",
+    "Linguine (Black Ice Crown)",
+    "Linguine (Black Ice King)",
+    "Linguine (Flame Crown)",
+    "Linguine (Galaxy King)",
+    "Linguine (Blood Galaxy Crown)",
+    "Linguine (Gold Galaxy Crown)",
+    "Linguine (Gold Galaxy King)",
+    "Linguine (Block Style)",
+    "Linguine (Black Astronaut)",
+    "Linguine (White Astronaut)",
+    "Linguine (Rose Astronaut)",
+    "Linguine (Blue Astronaut)",
+    "Linguine (Cyan Astronaut)",
+    "Linguine (Purple Astronaut)",
+    "Linguine (Lime Astronaut)",
+    "Linguine (Green Astronaut)",
+    "Linguine (Cursed Fighter)",
+    "Linguine With Red Eyes",
+    "Linguine With Green Eyes",
+    "Linguine With Teal Eyes",
+    "Linguine With Azure Eyes",
+    "Linguine With Navy Blue Eyes",
+    "Linguine With Dark Purple Eyes",
+    "Linguine With Purple Eyes",
+    "Linguine With Pink Eyes",
+    "Linguine (Heatmap)",
+    "Linguine [REDACTED]",
+    "Linguine With A Red Straw Hat",
+    "Linguine With An Orange Straw Hat",
+    "Linguine With A Green Straw Hat",
+    "Linguine With A Cyan Straw Hat",
+    "Linguine With A Blue Straw Hat",
+    "Linguine With A Dark Blue Straw Hat",
+    "Linguine With A Dark Purple Straw Hat",
+    "Linguine With A Purple Straw Hat",
+    "Linguine With A Pink Straw Hat",
+    "Linguine With A Dark Pink Straw Hat",
+    "Linguine (Straw Hat Pirate)",
+    "Linguine (Gold Straw Hat Pirate)",
+    "Linguine (Galaxy Eyes)",
+    "Linguine (Void Eyes)",
+    "Linguine (Void Sparkle Eyes)",
+    "Linguine (Red Sparkle Eyes)",
+    "Linguine (Blue Sparkle Eyes)",
+    "Linguine (Dark Blue Sparkle Eyes)",
+    "Linguine (Purple Sparkle Eyes)",
+    "Linguine (Pink Sparkle Eyes)",
+    "Linguine (Sparkle Eyes)",
+    "Linguine but the background isn’t transparent",
+    "Linguine (Comic Book)",
+    "Linguine (Pink Galaxy Sparkle Eyes)",
+    "Linguine (Radioactive Sparkle Eyes)",
+    "Linguine (Blue-Purple Fur)",
+    "Linguine (Bright Blue-Purple Fur)",
+    "Linguine (Teal-Purple Fur)",
+    "Linguine (Pink Sunset Fur)",
+    "Linguine (Sunset Fur)",
+    "Linguine (6-Eyes)",
+    "Linguine (Red Soul)",
+    "Linguine (Orange Soul)",
+    "Linguine (Yellow Soul)",
+    "Linguine (Green Soul)",
+    "Linguine (Soul)",
+    "Linguine (Cyan Soul)",
+    "Linguine (Blue Soul)",
+    "Linguine (Purple Soul)",
+    "Linguine (Monster Soul)",
+    "Linguine (Lost Soul)",
+    "Linguine (Halo)",
+    "Linguine (Star Eyes)",
+    "Linguine (Frenguine)",
+    "Linguine (Gambler)",
+    "Linguine with an Anti-Gambling Hat",
+    "Linguine with Ocean Sunset Headphones",
+    "Linguine with Sunset Headphones",
+    "Linguine with a Guitar",
+    "Linguine with the Domini Guineblade",
+    "Linguine with the Aereus Guineblade",
+    "Linguine with the Deformis Guineblade",
+    "Linguine with the Saltus Guineblade",
+    "Linguine with the Folium Guineblade",
+    "Linguine with the Gelida Guineblade",
+    "Linguine with the Glacies Guineblade",
+    "Linguine with the Oceanus Guineblade",
+    "Linguine with the Natare Guineblade",
+    "Linguine with the Nox Guineblade",
+    "Linguine with the Beatus Guineblade",
+    "Linguine with the Dilectio Guineblade",
+    "Linguine with the Sanguis Guineblade",
+    "Linguine with the Anima Guineblade",
+    "Linguine with the Praeteritus Guineblade",
+    "Linguine with the Rutilans Guineblade",
+    "Linguine with the Luceat Guineblade",
+    "Linguine with the Golden Guineblade",
+    "Linguine with the Aeger Guineblade",
+    "Linguine with the Tempestas Nivis Guineblade",
+    "Linguine with the Tempestas Guineblade",
+    "Linguine with the Fluctus Guineblade",
+    "Linguine with the Purpura Guineblade",
+    "Linguine with the Persici Guineblade",
+    "Linguine with the Puella Guineblade",
+    "Linguine with the Infernum Guineblade",
+    "Linguine with the Mortem Guineblade",
+    "Linguine with the Gratia Renatus Guineblade",
+    "Linguine with the SL42x1 Guineblade",
+    "Linguine with Dual SL42x1 GuineBlades",
+    "Linguine with the SL42x2 Guineblade",
+    "Linguine with Dual SL42x2 GuineBlades",
+    "Linguine with the SL42x3 Guineblade",
+    "Linguine with Dual SL42x3 GuineBlades",
+    "Linguine with the SL42x4 Guineblade",
+    "Linguine with Dual SL42x4 GuineBlades",
+    "Linguine with the SL42x5 Guineblade",
+    "Linguine with Dual SL42x5 GuineBlades",
+    "Linguine with Dual SL42x6 GuineBlades",
+    "Linguine with the SL42x6 Guineblade",
+    "Linguine with the SL42x7 Guineblade",
+    "Linguine with Dual SL42x7 GuineBlades",
+    "Linguine with the SL42x8 Guineblade",
+    "Linguine with Dual SL42x8 GuineBlades",
+    "Linguine with the SL42x9 Guineblade",
+    "Linguine with Dual SL42x9 GuineBlades",
+    "Linguine with the SL43x1 Guineblade",
+    "Linguine with Dual SL43x1 GuineBlades",
+    "Linguine with the SL43x2 Guineblade",
+    "Linguine with Dual SL43x2 GuineBlades",
+    "Linguine with the SL43x3 Guineblade",
+    "Linguine with Dual SL43x3 GuineBlades",
+    "Linguine with Dual SL43x4 GuineBlades",
+    "Linguine with the SL43x4 Guineblade",
+    "Linguine with the SL43x5 Guineblade",
+    "Linguine with Dual SL43x5 GuineBlades",
+    "Linguine with Quad SL44xSS GuineBlades",
+    "Linguine with the Demon Blade",
+    "Linguine with Dual Demon Blades",
+    "Linguine with the Frost Demon Blade",
+    "Linguine with Dual Frost Demon Blades",
+    "Linguine with the Fantasy Blade",
+    "Linguine with Dual Fantasy Blades",
+    "Linguine with an Eyepatch",
+    "Linguine with a Pirate Sword",
+    "Linguine with a Pirate Sword and An Eyepatch",
+    "Linguine with Dual Pirate Swords",
+    "Linguine with Dual Pirate Swords and An Eyepatch",
+    "Linguine (Pirate Captain)",
+    "Linguine with Dual Pirate Swords and A Peg Leg",
+    "Linguine (Pirate)",
+    "Linguine with a Pirate Sword and A Pegleg",
+    "Linguine with a Peg Leg",
+    "Linguine with the Forgotten Flavus Guineblade",
+    "Linguine with Dual Forgotten Flavus Guineblades",
+    "Linguine with the Forgotten Violaceum Guineblade",
+    "Linguine with Dual Forgotten Violaceum Guineblades",
+    "Linguine with the Ancient Emerald Guineblade",
+    "Linguine with Dual Ancient Emerald Guineblades",
+    "Linguine with the Ancient Copper Guineblade",
+    "Linguine with Dual Ancient Copper Guineblades",
+    "Linguine with the Ancient Sapphire Guineblade",
+    "Linguine with Dual Ancient Sapphire Guineblades",
+    "Linguine with the Ancient Iolite Guineblade",
+    "Linguine with Dual Ancient Iolite Guineblades",
+    "Linguine with the Ancient Kunzite Guineblade",
+    "Linguine with Dual Ancient Kunzite Guineblades",
+    "Linguine (Clones)",
+    "Linguine (Comically Large Eyes)",
+    "Linguine (Addicted to Gambling)",
+    "Linguine (Money Eyes)",
+    "Linguine with Light Red Headphones",
+    "Linguine with Red Headphones",
+    "Linguine with Orange Headphones",
+    "Linguine with Gold Headphones",
+    "Linguine with Yellow Headphones",
+    "Linguine with Light Green Headphones",
+    "Linguine with Green Headphones",
+    "Linguine with Teal Headphones",
+    "Linguine with Cyan Headphones",
+    "Linguine with Light Blue Headphones",
+    "Linguine with Blue Headphones",
+    "Linguine with Dark Blue Headphones",
+    "Linguine with Indigo Headphones",
+    "Linguine with Purple Headphones",
+    "Linguine with Pink Headphones",
+    "Linguine with Very Pink Headphones",
+    "Linguine with a Witch Hat (Blood Of Creation)",
+    "Linguine with a Dark Blue Bike Helmet",
+    "Linguine with a Purple Bike Helmet",
+    "Linguine with a Light Purple Bike Helmet",
+    "Linguine with a Pink Bike Helmet",
+    "Linguine with a Rose Bike Helmet",
+    "Linguine with a Red Bike Helmet",
+    "Linguine with a Orange Bike Helmet",
+    "Linguine with a Lime Green Bike Helmet",
+    "Linguine with a Green Bike Helmet",
+    "Linguine with a Teal Bike Helmet",
+    "Linguine with a Light Blue Bike Helmet",
+    "Linguine with a Blue Bike Helmet",
+    "Linguine with a White Bike Helmet",
+    "Linguine with a Guardian Of Heaven Helmet",
+    "Linguine with a Guardian Of Heaven Golden Helmet",
+    "Linguine with a Guardian Of Heaven Iron Helmet",
+    "Linguine (Very Pixelated)",
+    "Linguine (Static)",
+    "Linguine (Nightmare)",
+    "Linguine with a Skateboard (Orange Wheels) (Sketched)",
+    "Linguine with a Skateboard (Red Wheels) (Sketched)",
+    "Linguine with a Skateboard (Green Wheels) (Sketched)",
+    "Linguine with a Skateboard (Blue Wheels) (Sketched)",
+    "Linguine with a Skateboard (Light Blue Wheels) (Sketched)",
+    "Linguine with a Skateboard (Sketched)",
+    "Linguine with a Golden Skateboard (Sketched)",
+    "Linguine (Friend)",
+    "Linguine (Outlaw)",
+    "Linguine (Dramatic Outlaw)",
+    "Linguine (Taking Too Long)",
+    "Linguine (Dog)",
+    "Linguine (Chef)",
+    "Linguine (Censored)",
+    "Linguine (Disturbing Eyes)",
+    "Linguine (Shield Guardian)",
+    "Linguine (10% Transparent)",
+    "Linguine (20% Transparent)",
+    "Linguine (30% Transparent)",
+    "Linguine (40% Transparent)",
+    "Linguine (50% Transparent)",
+    "Linguine (Slow Motion)",
+    "Linguine (Happy)",
+    "Linguine (Job Application)",
+    "Linguine (Pixelized Low Poly)",
+    "Linguine (Fanart)",
+    "Linguine (Pixelated and Sad)",
+    "Linguine (Boiled)",
+    "Linguine (Leuitenant)",
+    "Linguine (Graphic With Glasses)",
+    "Linguine (Graphic)",
+    "Linguine (Rubber Ducky)",
+    "Linguine (Bubble)",
+    "Potato",
+    "Grunky",
+    "Muffin",
+    "Linguine (Glitched)",
+    "Linguine (Hacked)",
+    "Linguine (TV)",
+    "Linguine (50k+ Players Celebration)",
+    "Linguine (DEV)",
+    "Linguine but he has a ruler",
+    "Linguine but he has two rulers",
+    "Linguine (Rotini Colony Scout)",
+    "Linguine (Rotini Colony Elite Scout)",
+    "Default Linguine (Rotini Colony Scout Disguise)",
+    "Linguine (Rotini Colony Warrior)",
+    "Linguine (Rotini Colony Super Elite Warrior)",
+    "Linguine (Rotini Colony Elite Warrior)",
+    "Linguine (Rotini Colony Sailor)",
+    "Linguine (Boonie Hat)",
+    "Jack With A Green Visor",
+    "Jack With A Red Visor",
+    "Jack With A Purple Visor",
+    "Jack (Guardian)",
+    "Jack (Golden Guardian)",
+    "Jack (Silver Guardian)",
+    "Jack (Jack-Metal Guardian)",
+    "Jack (Dual SL42x9 GuineBlades)",
+    "Jack (Sunglasses)",
+    "Linguine With A Dark Purple Eye Scarf",
+    "Linguine With A Dark Blue Eye Scarf",
+    "Linguine With A Blue Eye Scarf",
+    "Linguine With A Green Eye Scarf",
+    "Linguine With A Dark Green Eye Scarf",
+    "Linguine With An Eye Scarf",
+    "Anti-Jack Linguine",
+    "Linguine With Fancy Black Sunglasses (CONTAMINATED)",
+    "Linguine With Fancy Black Sunglasses",
+    "Linguine With Fancy Red Sunglasses",
+    "Linguine With Fancy Orange Sunglasses",
+    "Linguine With Fancy Gold Sunglasses",
+    "Linguine With Fancy Yellow Sunglasses",
+    "Linguine With Fancy Lime Green Sunglasses",
+    "Linguine With Fancy Green Sunglasses",
+    "Linguine With Fancy Very Green Sunglasses",
+    "Linguine With Fancy Teal Sunglasses",
+    "Linguine With Fancy Cyan Sunglasses",
+    "Linguine With Fancy Light Blue Sunglasses",
+    "Linguine With Fancy Blue Sunglasses",
+    "Linguine With Fancy Dark Blue Sunglasses",
+    "Linguine With Fancy Dark Purple Sunglasses",
+    "Linguine With Fancy Purple Sunglasses",
+    "Linguine With Fancy Pink Sunglasses",
+    "Linguine With Fancy Black Sunglasses (CONTAMINATED - Flashback)",
+    "Linguine (Warrior)",
+    "Jack (Warrior)",
+    "Linguine (Golden Warrior)",
+    "Jack (Golden Warrior)",
+    "Linguine (Iron Warrior)",
+    "Jack (Iron Warrior)",
+    "Jack (Jack-Metal Warrior)",
+    "Linguine (Vintage Game Red)",
+    "Linguine (Glitched Low Poly)",
+    "Linguine (Sphere)",
+    "Linguine (Recursive)",
+    "Linguine (Bad Wifi)",
+    "Linguine (Sunflower)",
+    "Linguine (Outdated Painting Tool)",
+    "Linguine (Masterpiece)",
+    "Linguine (Derpy)",
+    "Linguine (Uncanny)",
+    "Linguine (Normal Map)",
+    "Linguine but the data transmission was incomplete",
+    "Linguine (God Of Pineapples)",
+    "Linguine (Knight)",
+    "Linguine but he's a Pineapple",
+    "Linguine With A Gold Graduation Cap",
+    "Linguine With A Red Skull Mask",
+    "Linguine With A Purple Skull Mask",
+    "Linguine With A Rainbow Skull Mask",
+    "Linguine (Fancy Outfit)",
+    "Linguine (Ice Mage)",
+    "Linguine (Fire Mage)",
+    "Linguine (Galaxy Mage)",
+    "Linguine With Crazy Steampunk Glasses",
+    "Linguine With A Pickle Crown",
+    "Linguine With A Blessed Pickle On His Head",
+    "Linguine (Twisted)",
+    "Linguine (Extreme Perspective)",
+    "Linguine (Blobgob Elemental)",
+    "Linguine With A Skull Mask",
+    "Linguine With An Evil Skull Mask",
+    "Linguine With An Enchanted Skull Mask",
+    "Linguine (Warrior Viking)",
+    "Linguine (Sunset Warrior Viking)",
+    "Linguine (Cassette)",
+    "Linguine With Galaxy Sunglasses",
+    "Linguine With A Prison Guard Helmet",
+    "Jack (Prison Guard Helmet)",
+    "Linguine With A Copper Prison Guard Helmet",
+    "Jack (Copper Prison Guard Helmet)",
+    "Linguine With A Gold Prison Guard Helmet",
+    "Jack (Gold Prison Guard Helmet)",
+    "Jack (Egg)",
+    "Linguine with a right-eye gold monocle",
+    "Linguine with a left-eye gold monocle",
+    "Jack with a left-eye gold monocle",
+    "Jack with a right-eye gold monocle",
+    "Jack (Scientist)",
+    "Jack with a left-eye monocle",
+    "Linguine with a left-eye monocle",
+    "Linguine with a right-eye monocle",
+    "Linguine (Embroydery)",
+    "Linguine Orb Of Truth",
+    "Linguine (Raining)",
+    "Linguine (Manga)",
+    "Linguine (Uhh)",
+    "Linguine (Uhhh)",
+    "Linguine (Damaged Projector)",
+    "Linguine (Spooky Static)",
+    "Linguine (Uhhhh)",
+    "Linguine (Uhhhhh)",
+    "Linguine (Uhhhhhh)",
+    "Linguine (Uhhhhhhh)",
+    "Linguine (Very Glitched)",
+    "Linguine (Aberation)",
+    "Linguine (Noclipped)",
+    "Linguine (Fatal Error)",
+    "Linguine (Hacked Error)",
+    "Linguine (Digital Error)",
+    "Linguine (Vintage Photo)",
+    "Linguine (Uh)",
+    "Linguine (Twirled)",
+    "Linguine (Extruding Cubes)",
+    "Linguine (Solarized)",
+    "Linguine (Genga)",
+    "Linguine (Embossed)",
+    "Linguine (Blurry Memory)",
+    "Linguine (GPU Issue)",
+    "Linguine (Run)",
+    "Linguine With A Designer Brand Box Logo Black Cap",
+    "Linguine With A Designer Brand Box Logo White Cap",
+    "Linguine With A Designer Brand Box Logo Red Cap",
+    "Linguine With A Designer Brand Box Logo Blue Cap",
+    "Linguine With A Designer Brand Box Logo Green Cap",
+    "Linguine With A Designer Brand Box Logo Denim Cap",
+    "Linguine With A Designer Brand Box Logo Black Denim Cap",
+    "Linguine With A Designer Brand Box Logo Skull Pattern Blue Cap",
+    "Linguine With A Designer Brand Box Logo Skull Pattern Cap",
+    "Linguine With A Designer Brand Box Logo Skull Pattern White Cap",
+    "Linguine With A Designer Brand Box Logo Skull Pattern Red Cap",
+    "Linguine With A Designer Brand Box Logo Skull Pattern Green Cap",
+    "Linguine With A Designer Brand Box Logo Golden Skull Pattern Green Cap",
+    "Linguine With A Designer Brand Box Logo Golden Skull Pattern Blue Cap",
+    "Linguine With A Designer Brand Box Logo Golden Skull Pattern Cap",
+    "Linguine With A Designer Brand Box Logo Golden Skull Pattern Red Cap",
+    "Linguine With A Designer Brand Box Logo Golden Skull Pattern White Cap",
+    "Jack (Recruiter)",
+    "Jack (Experienced Recruiter)",
+    "Linguine With A Grey Blindfold",
+    "Anti-Jack Linguine (Blindfolded)",
+    "Linguine With A Red Blindfold",
+    "Linguine With An Orange Blindfold",
+    "Linguine With A Yellow Blindfold",
+    "Linguine With A Lime Green Blindfold",
+    "Linguine With A Green Blindfold",
+    "Linguine With A Cyan Blindfold",
+    "Linguine With A Light Blue Blindfold",
+    "Linguine With A Blue Blindfold",
+    "Linguine With A Purple Blindfold",
+    "Linguine With A Light Purple Blindfold",
+    "Linguine With A Pink Blindfold",
+    "Linguine With A White Blindfold",
+    "Linguine With A Black Blindfold",
+    "Jack (Blindfolded)",
+    "Jack (Stacked)",
+    "Linguine With A Red Witch Hat",
+    "Jack with a Red Witch Hat",
+    "Linguine (Green Paint)",
+    "Anti-Jack - Green Paint",
+    "Jack (Star Eyes)",
+    "Jack (Pirate)",
+    "Jack (Mage Of Truth)",
+    "Linguine (Amulet of truth)",
+    "Linguine With A Ruby Amulet",
+    "Linguine With An Orange Sapphire Amulet",
+    "Linguine With A Citrine Amulet",
+    "Linguine With A Peridot Amulet",
+    "Linguine With An Emerald Amulet",
+    "Linguine With A Paraiba Tourmaline Amulet",
+    "Linguine With An Aquamarine Amulet",
+    "Linguine With A Lapis Lazuli Amulet",
+    "Linguine With An Amethyst Amulet",
+    "Linguine With A Tanzanite Amulet",
+    "Linguine (Amulet of truth - Green Paint)",
+    "Supreme Jack",
+    "Linguine With A Jade Crown",
+    "Linguine With A Jade Crown (Scars)",
+    "Linguine (Abstract)",
+    "Linguine With Cool Purple Ski Goggles",
+    "Linguine With Cool Purple Ski Goggles (No Mortality Core)",
+    "Jack",
+    "Linguine With An Eye Scarf (Scar)",
+    "Linguine With Fancy Black Sunglasses (CONTAMINATED - Flashback - Scar)",
+    "Linguine With A Dark Blue Lei (Scars)",
+    "Jack (Scars)",
+    "Linguine With An Eye Scarf (Faded Scar)",
+    "Linguine With An Eye Scarf (Faded Scar - No Mortality Core)",
+    "Anti-Jack Linguine (No Mortality Core)",
+    "Linguine With An Eye Scarf (Blood Of Creation Absorbed)",
+    "Jack with a Designer Brand Box Logo Skull Pattern Green Cap",
+    "Jack (Twirled)",
+    "Jack (Striped)",
+    "Jack (Silly)",
+    "Jack (Chad)",
+    "Jack (Inverted)",
+    "Jack (Very Pixelated)",
+    "Linguine With A Painted Cape (Blue)",
+    "Linguine With An Update 3 Leather Jacket",
+    "Linguine With An Update 3 Red Leather Jacket",
+    "Linguine (Weird Pattern)",
+    "Linguine (Ink Style) (Red)",
+    "Linguine (Ink Style) (Orange)",
+    "Linguine (Ink Style) (Yellow)",
+    "Linguine (Ink Style) (Lime Green)",
+    "Linguine (Ink Style) (Green)",
+    "Linguine (Ink Style) (Dark Green)",
+    "Linguine (Ink Style) (Cyan)",
+    "Linguine (Ink Style) (Light Blue)",
+    "Linguine (Ink Style) (Blue)",
+    "Linguine (Ink Style) (Dark Blue)",
+    "Linguine (Ink Style) (Purple)",
+    "Linguine (Ink Style) (Light Purple)",
+    "Linguine (Ink Style) (Pink)",
+    "Linguine (Red X-Ray)",
+    "Linguine (Orange X-Ray)",
+    "Linguine (Gold X-Ray)",
+    "Linguine (Lime Green X-Ray)",
+    "Linguine (Green X-Ray)",
+    "Linguine (Radioactive X-Ray)",
+    "Linguine (Teal X-Ray)",
+    "Linguine (Cyan X-Ray)",
+    "Linguine (Light Blue X-Ray)",
+    "Linguine (Blue X-Ray)",
+    "Linguine (Dark Blue X-Ray)",
+    "Linguine (Ocean Blue X-Ray)",
+    "Linguine (Dark Purple X-Ray)",
+    "Linguine (Purple X-Ray)",
+    "Linguine (Pink X-Ray)",
+    "Linguine (Dark Pink X-Ray)",
+    "Linguine (Sunrise X-Ray)",
+    "Linguine (Sunset X-Ray)",
+    "Linguine (Whirlpool)",
+    "Linguine (Dark Blue Whirlpool)",
+    "Linguine (Dark Purple Swirls)",
+    "Linguine (Purple Swirls)",
+    "Linguine (Pink Swirls)",
+    "Linguine (Red Swirls)",
+    "Linguine (Orange Swirls)",
+    "Linguine (Yellow Swirls)",
+    "Linguine (Lime Green Swirls)",
+    "Linguine (Green Swirls)",
+    "Linguine (Teal Swirls)",
+    "Linguine (Cyan Swirls)",
+    "Linguine (ABOMINATION)",
+    "Linguine With A Grey Balaclava",
+    "Linguine With A Gold Balaclava",
+    "Linguine With A Green Balaclava",
+    "Linguine With A Teal Balaclava",
+    "Linguine With A Cyan Balaclava",
+    "Linguine With A Light Blue Balaclava",
+    "Linguine With A Blue Balaclava",
+    "Linguine With A Dark Blue Balaclava",
+    "Linguine With A Dark Purple Balaclava",
+    "Linguine With A Purple Balaclava",
+    "Linguine With A Light Purple Balaclava",
+    "Linguine With A Pink Balaclava",
+    "Linguine With A Dark Pink Balaclava",
+    "Linguine With A Red Balaclava",
+    "Linguine With An Orange Balaclava",
+    "Linguine With A Yellow Balaclava",
+    "Linguine With A Yellow Ski Mask",
+    "Linguine With A Light Green Ski Mask",
+    "Linguine With A Green Ski Mask",
+    "Linguine With A Teal Ski Mask",
+    "Linguine With A Cyan Ski Mask",
+    "Linguine With A Light Blue Ski Mask",
+    "Linguine With A Blue Ski Mask",
+    "Linguine With A Dark Blue Ski Mask",
+    "Linguine With A Darker Blue Ski Mask",
+    "Linguine With A Darkest Blue Ski Mask",
+    "Linguine With A Dark Purple Ski Mask",
+    "Linguine With A Purple Ski Mask",
+    "Linguine With A Dark Pink Ski Mask",
+    "Linguine With A Pink Ski Mask",
+    "Linguine With A Red Ski Mask",
+    "Linguine With A Dark Orange Ski Mask",
+    "Linguine With An Orange Ski Mask",
+    "Linguine With A Golden Ski Mask",
+    "Linguine (Eyestrain)",
+    "Linguine (weird eldritch horror)",
+    "Linguine-Cola (Fish Flavor)",
+    "Linguine-Cola (Gold Guava Flavor)",
+    "Linguine With A Gold Linguine Friend Crown",
+    "Linguine With A Silver Linguine Friend Crown",
+    "Linguine With A Blue Branded Visor (Linguine Shop Worker)",
+    "Linguine With A Blue Branded Visor (Linguine Fishing Shop Worker)",
+    "Linguine With A Samurai Bandana (Linguine Shop Worker)",
+    "Linguine With A Samurai Bandana (Linguine Fishing Shop Worker)",
+    "Linguine With Comically Large Eyes (Linguine Shop Worker)",
+    "Linguine With Comically Large Eyes (Linguine Fishing Shop Worker)",
+    "Linguine With A Fedora (Linguine Fishing Shop Worker)",
+    "Linguine With A Fedora (Linguine Shop Worker)",
+    "Linguine With A Blue Headband (Linguine Shop Worker)",
+    "Linguine With A Blue Headband (Linguine Fishing Shop Worker)",
+    "Linguine With A Boonie Hat (Linguine Shop Worker)",
+    "Linguine With A Boonie Hat (Linguine Fishing Shop Worker)",
+    "Linguine With Black Spooky Makeup",
+    "Linguine With Red Spooky Makeup",
+    "Linguine With Orange Spooky Makeup",
+    "Linguine With Green Spooky Makeup",
+    "Linguine (Ghost Costume)",
+    "Linguine Wearing A Pumpkin",
+    "Linguine Wearing An Enchanted Pumpkin",
+    "Linguine With A Half Skeleton Face",
+    "Linguine (Skeleton)",
+    "Linguine but he's a turkey leg"
+  ],
+  "locations": [
+    {
+      "name": "Ravioli Coast",
+      "continent": "Linguineland",
+      "region": "Ravioli Region",
+      "difficulty": 3,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          794,
+          227
+        ],
+        [
+          426,
+          236
+        ]
+      ]
+    },
+    {
+      "name": "Linguine Lake",
+      "continent": "Linguineland",
+      "region": "Ravioli Region",
+      "difficulty": 1,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          794,
+          227
+        ],
+        [
+          803,
+          381
+        ]
+      ]
+    },
+    {
+      "name": "Ravioli Lake",
+      "continent": "Linguineland",
+      "region": "Ravioli Region",
+      "difficulty": 3,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          794,
+          227
+        ],
+        [
+          531,
+          315
+        ]
+      ]
+    },
+    {
+      "name": "Ravioli Shore",
+      "continent": "Linguineland",
+      "region": "Ravioli Region",
+      "difficulty": 6,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          794,
+          227
+        ],
+        [
+          915,
+          514
+        ]
+      ]
+    },
+    {
+      "name": "Linguine Coast",
+      "continent": "Linguineland",
+      "region": "Ravioli Region",
+      "difficulty": 3,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          794,
+          227
+        ],
+        [
+          1024,
+          185
+        ]
+      ]
+    },
+    {
+      "name": "Linguine Point",
+      "continent": "Linguineland",
+      "region": "Ravioli Region",
+      "difficulty": 6,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          794,
+          227
+        ],
+        [
+          709,
+          218
+        ]
+      ]
+    },
+    {
+      "name": "Spaghetti Lake",
+      "continent": "Linguineland",
+      "region": "Spaghetti Region",
+      "difficulty": 1,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          510,
+          284
+        ],
+        [
+          670,
+          475
+        ]
+      ]
+    },
+    {
+      "name": "Spaghetti Coast",
+      "continent": "Linguineland",
+      "region": "Spaghetti Region",
+      "difficulty": 3,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          510,
+          284
+        ],
+        [
+          670,
+          254
+        ]
+      ]
+    },
+    {
+      "name": "Silly Beach",
+      "continent": "Linguineland",
+      "region": "Spaghetti Region",
+      "difficulty": 1,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          510,
+          284
+        ],
+        [
+          492,
+          396
+        ]
+      ]
+    },
+    {
+      "name": "Lake Silly",
+      "continent": "Linguineland",
+      "region": "Spaghetti Region",
+      "difficulty": 6,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          510,
+          284
+        ],
+        [
+          740,
+          378
+        ]
+      ]
+    },
+    {
+      "name": "Lake Penne",
+      "continent": "Linguineland",
+      "region": "Penne Region",
+      "difficulty": 1,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          610,
+          339
+        ],
+        [
+          601,
+          327
+        ]
+      ]
+    },
+    {
+      "name": "Penne Lake",
+      "continent": "Linguineland",
+      "region": "Penne Region",
+      "difficulty": 3,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          610,
+          339
+        ],
+        [
+          540,
+          435
+        ]
+      ]
+    },
+    {
+      "name": "Northern Infinite Milk Lake",
+      "continent": "Linguineland",
+      "region": "Penne Region",
+      "difficulty": 10,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          610,
+          339
+        ],
+        [
+          761,
+          417
+        ]
+      ]
+    },
+    {
+      "name": "Puffpuff Pier",
+      "continent": "Linguineland",
+      "region": "Pappardelle Region",
+      "difficulty": 1,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          595,
+          463
+        ],
+        [
+          918,
+          333
+        ]
+      ]
+    },
+    {
+      "name": "Lake Pappardelle",
+      "continent": "Linguineland",
+      "region": "Pappardelle Region",
+      "difficulty": 4,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          595,
+          463
+        ],
+        [
+          507,
+          435
+        ]
+      ]
+    },
+    {
+      "name": "Bryan Beach",
+      "continent": "Linguineland",
+      "region": "Pappardelle Region",
+      "difficulty": 1,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          595,
+          463
+        ],
+        [
+          691,
+          541
+        ]
+      ]
+    },
+    {
+      "name": "Pappardelle Coast",
+      "continent": "Linguineland",
+      "region": "Pappardelle Region",
+      "difficulty": 1,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          595,
+          463
+        ],
+        [
+          404,
+          574
+        ]
+      ]
+    },
+    {
+      "name": "Infinite Milk Lake",
+      "continent": "Linguineland",
+      "region": "Pappardelle Region",
+      "difficulty": 10,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          595,
+          463
+        ],
+        [
+          773,
+          360
+        ]
+      ]
+    },
+    {
+      "name": "Silly Lake",
+      "continent": "Linguineland",
+      "region": "Macaroni Region",
+      "difficulty": 8,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          456,
+          381
+        ],
+        [
+          598,
+          384
+        ]
+      ]
+    },
+    {
+      "name": "Macaroni Coast",
+      "continent": "Linguineland",
+      "region": "Macaroni Region",
+      "difficulty": 6,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          456,
+          381
+        ],
+        [
+          531,
+          324
+        ]
+      ]
+    },
+    {
+      "name": "Lake Macaroni",
+      "continent": "Linguineland",
+      "region": "Macaroni Region",
+      "difficulty": 4,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          456,
+          381
+        ],
+        [
+          712,
+          381
+        ]
+      ]
+    },
+    {
+      "name": "Lake Fettuccine",
+      "continent": "Linguineland",
+      "region": "Fettuccine Region",
+      "difficulty": 4,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          444,
+          484
+        ],
+        [
+          667,
+          303
+        ]
+      ]
+    },
+    {
+      "name": "Fettuccine Beach",
+      "continent": "Linguineland",
+      "region": "Fettuccine Region",
+      "difficulty": 1,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          444,
+          484
+        ],
+        [
+          743,
+          408
+        ]
+      ]
+    },
+    {
+      "name": "Linguine Beach",
+      "continent": "Linguineland",
+      "region": "Fettuccine Region",
+      "difficulty": 2,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          444,
+          484
+        ],
+        [
+          743,
+          617
+        ]
+      ]
+    },
+    {
+      "name": "Fettuccine Shores",
+      "continent": "Linguineland",
+      "region": "Fettuccine Region",
+      "difficulty": 4,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          444,
+          484
+        ],
+        [
+          432,
+          445
+        ]
+      ]
+    },
+    {
+      "name": "Fettuccine Point",
+      "continent": "Linguineland",
+      "region": "Fettuccine Region",
+      "difficulty": 6,
+      "clicks": [
+        [
+          824,
+          266
+        ],
+        [
+          444,
+          484
+        ],
+        [
+          571,
+          215
+        ]
+      ]
+    },
+    {
+      "name": "Treccioni Beach",
+      "continent": "Trottoleland",
+      "region": "Treccioni Territory",
+      "difficulty": 4,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          682,
+          454
+        ],
+        [
+          694,
+          309
+        ]
+      ]
+    },
+    {
+      "name": "Lake Treccioni",
+      "continent": "Trottoleland",
+      "region": "Treccioni Territory",
+      "difficulty": 8,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          682,
+          454
+        ],
+        [
+          655,
+          442
+        ]
+      ]
+    },
+    {
+      "name": "Silly Shoreline",
+      "continent": "Trottoleland",
+      "region": "Treccioni Territory",
+      "difficulty": 6,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          682,
+          454
+        ],
+        [
+          839,
+          520
+        ]
+      ]
+    },
+    {
+      "name": "Gobgob Pier",
+      "continent": "Trottoleland",
+      "region": "Treccioni Territory",
+      "difficulty": 4,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          682,
+          454
+        ],
+        [
+          564,
+          221
+        ]
+      ]
+    },
+    {
+      "name": "Treccioni Coast",
+      "continent": "Trottoleland",
+      "region": "Treccioni Territory",
+      "difficulty": 7,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          682,
+          454
+        ],
+        [
+          498,
+          342
+        ]
+      ]
+    },
+    {
+      "name": "Silly Shores",
+      "continent": "Trottoleland",
+      "region": "Treccioni Territory",
+      "difficulty": 8,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          682,
+          454
+        ],
+        [
+          462,
+          556
+        ]
+      ]
+    },
+    {
+      "name": "Trofie Beach",
+      "continent": "Trottoleland",
+      "region": "Trofie Territory",
+      "difficulty": 4,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          876,
+          275
+        ],
+        [
+          589,
+          351
+        ]
+      ]
+    },
+    {
+      "name": "Lake Trofie",
+      "continent": "Trottoleland",
+      "region": "Trofie Territory",
+      "difficulty": 7,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          876,
+          275
+        ],
+        [
+          719,
+          309
+        ]
+      ]
+    },
+    {
+      "name": "Trofie Point",
+      "continent": "Trottoleland",
+      "region": "Trofie Territory",
+      "difficulty": 7,
+      "clicks": [
+        [
+          915,
+          592
+        ],
+        [
+          876,
+          275
+        ],
+        [
+          755,
+          405
+        ]
+      ]
+    },
+    {
+      "name": "Barbine Beach",
+      "continent": "Rigatoniland",
+      "region": "Barbine District",
+      "difficulty": 2,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          634,
+          191
+        ],
+        [
+          444,
+          236
+        ]
+      ]
+    },
+    {
+      "name": "Barbine Shoreline",
+      "continent": "Rigatoniland",
+      "region": "Barbine District",
+      "difficulty": 2,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          634,
+          191
+        ],
+        [
+          568,
+          170
+        ]
+      ]
+    },
+    {
+      "name": "Gorblegorble Pier",
+      "continent": "Rigatoniland",
+      "region": "Barbine District",
+      "difficulty": 4,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          634,
+          191
+        ],
+        [
+          821,
+          269
+        ]
+      ]
+    },
+    {
+      "name": "Lake Barbine",
+      "continent": "Rigatoniland",
+      "region": "Barbine District",
+      "difficulty": 7,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          634,
+          191
+        ],
+        [
+          531,
+          269
+        ]
+      ]
+    },
+    {
+      "name": "Reiku Baabin",
+      "continent": "Rigatoniland",
+      "region": "Barbine District",
+      "difficulty": 8,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          634,
+          191
+        ],
+        [
+          673,
+          236
+        ]
+      ]
+    },
+    {
+      "name": "Lago Barbin",
+      "continent": "Rigatoniland",
+      "region": "Barbine District",
+      "difficulty": 7,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          634,
+          191
+        ],
+        [
+          758,
+          312
+        ]
+      ]
+    },
+    {
+      "name": "Cold Beach",
+      "continent": "Rigatoniland",
+      "region": "Fettuccine District",
+      "difficulty": 5,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          320,
+          384
+        ],
+        [
+          555,
+          278
+        ]
+      ]
+    },
+    {
+      "name": "Fettuccine Coast",
+      "continent": "Rigatoniland",
+      "region": "Fettuccine District",
+      "difficulty": 7,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          320,
+          384
+        ],
+        [
+          607,
+          493
+        ]
+      ]
+    },
+    {
+      "name": "Fettuccine Lake",
+      "continent": "Rigatoniland",
+      "region": "Fettuccine District",
+      "difficulty": 5,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          320,
+          384
+        ],
+        [
+          664,
+          363
+        ]
+      ]
+    },
+    {
+      "name": "Fettuccine Peak",
+      "continent": "Rigatoniland",
+      "region": "Fettuccine District",
+      "difficulty": 8,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          320,
+          384
+        ],
+        [
+          444,
+          423
+        ]
+      ]
+    },
+    {
+      "name": "Cold Lake",
+      "continent": "Rigatoniland",
+      "region": "Ziti District",
+      "difficulty": 8,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          528,
+          324
+        ],
+        [
+          583,
+          327
+        ]
+      ]
+    },
+    {
+      "name": "Lake Ziti",
+      "continent": "Rigatoniland",
+      "region": "Ziti District",
+      "difficulty": 8,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          528,
+          324
+        ],
+        [
+          722,
+          417
+        ]
+      ]
+    },
+    {
+      "name": "Fiori Coast",
+      "continent": "Rigatoniland",
+      "region": "Fiori District",
+      "difficulty": 2,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          749,
+          375
+        ],
+        [
+          743,
+          242
+        ]
+      ]
+    },
+    {
+      "name": "Big Lake",
+      "continent": "Rigatoniland",
+      "region": "Fiori District",
+      "difficulty": 8,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          749,
+          375
+        ],
+        [
+          640,
+          378
+        ]
+      ]
+    },
+    {
+      "name": "Coast Fiori",
+      "continent": "Rigatoniland",
+      "region": "Fiori District",
+      "difficulty": 2,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          749,
+          375
+        ],
+        [
+          785,
+          287
+        ]
+      ]
+    },
+    {
+      "name": "Little Lake Lasagne",
+      "continent": "Rigatoniland",
+      "region": "Lasagne District",
+      "difficulty": 5,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          607,
+          526
+        ],
+        [
+          622,
+          339
+        ]
+      ]
+    },
+    {
+      "name": "Lasagne Beach",
+      "continent": "Rigatoniland",
+      "region": "Lasagne District",
+      "difficulty": 5,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          607,
+          526
+        ],
+        [
+          540,
+          402
+        ]
+      ]
+    },
+    {
+      "name": "Lasagne Shore",
+      "continent": "Rigatoniland",
+      "region": "Lasagne District",
+      "difficulty": 5,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          607,
+          526
+        ],
+        [
+          697,
+          454
+        ]
+      ]
+    },
+    {
+      "name": "Lasagne Sands",
+      "continent": "Rigatoniland",
+      "region": "Lasagne District",
+      "difficulty": 5,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          607,
+          526
+        ],
+        [
+          815,
+          435
+        ]
+      ]
+    },
+    {
+      "name": "Pici Point",
+      "continent": "Rigatoniland",
+      "region": "Pici District",
+      "difficulty": 7,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          873,
+          556
+        ],
+        [
+          803,
+          327
+        ]
+      ]
+    },
+    {
+      "name": "Lake Pici",
+      "continent": "Rigatoniland",
+      "region": "Pici District",
+      "difficulty": 9,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          873,
+          556
+        ],
+        [
+          682,
+          372
+        ]
+      ]
+    },
+    {
+      "name": "Pici Peak",
+      "continent": "Rigatoniland",
+      "region": "Pici District",
+      "difficulty": 9,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          873,
+          556
+        ],
+        [
+          776,
+          454
+        ]
+      ]
+    },
+    {
+      "name": "Soggy Beach",
+      "continent": "Rigatoniland",
+      "region": "Gomiti District",
+      "difficulty": 2,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          942,
+          390
+        ],
+        [
+          700,
+          257
+        ]
+      ]
+    },
+    {
+      "name": "Gomiti Beach",
+      "continent": "Rigatoniland",
+      "region": "Gomiti District",
+      "difficulty": 2,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          942,
+          390
+        ],
+        [
+          812,
+          303
+        ]
+      ]
+    },
+    {
+      "name": "Lake Gomiti",
+      "continent": "Rigatoniland",
+      "region": "Gomiti District",
+      "difficulty": 9,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          942,
+          390
+        ],
+        [
+          676,
+          336
+        ]
+      ]
+    },
+    {
+      "name": "Gomiti Lake",
+      "continent": "Rigatoniland",
+      "region": "Gomiti District",
+      "difficulty": 10,
+      "clicks": [
+        [
+          326,
+          173
+        ],
+        [
+          942,
+          390
+        ],
+        [
+          743,
+          426
+        ]
+      ]
+    },
+    {
+      "name": "Contact Point Beach",
+      "continent": "Nuvoleland",
+      "region": "Rotini Colony",
+      "difficulty": 1,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          667,
+          185
+        ],
+        [
+          619,
+          287
+        ]
+      ]
+    },
+    {
+      "name": "Trade Beach",
+      "continent": "Nuvoleland",
+      "region": "Rotini Colony",
+      "difficulty": 2,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          667,
+          185
+        ],
+        [
+          737,
+          287
+        ]
+      ]
+    },
+    {
+      "name": "The Hot Lake",
+      "continent": "Nuvoleland",
+      "region": "Rotini Colony",
+      "difficulty": 9,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          667,
+          185
+        ],
+        [
+          652,
+          348
+        ]
+      ]
+    },
+    {
+      "name": "Resource Shores",
+      "continent": "Nuvoleland",
+      "region": "Rotini Colony",
+      "difficulty": 3,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          667,
+          185
+        ],
+        [
+          743,
+          372
+        ]
+      ]
+    },
+    {
+      "name": "Hideout Lake",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 9,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          414,
+          348
+        ]
+      ]
+    },
+    {
+      "name": "Forgotten Beach",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 9,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          643,
+          538
+        ]
+      ]
+    },
+    {
+      "name": "Hidden Peak",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 10,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          205,
+          239
+        ]
+      ]
+    },
+    {
+      "name": "Lost Shores",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 9,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          281,
+          432
+        ]
+      ]
+    },
+    {
+      "name": "Forgotten Sands",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 9,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          377,
+          161
+        ]
+      ]
+    },
+    {
+      "name": "Lost Beach",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 10,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          667,
+          239
+        ]
+      ]
+    },
+    {
+      "name": "Lost Point",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 5,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          960,
+          118
+        ]
+      ]
+    },
+    {
+      "name": "Forgotten Point",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 5,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          927,
+          602
+        ]
+      ]
+    },
+    {
+      "name": "Lost Colossal Lake",
+      "continent": "Nuvoleland",
+      "region": "Unknown Lands",
+      "difficulty": 10,
+      "clicks": [
+        [
+          226,
+          505
+        ],
+        [
+          604,
+          442
+        ],
+        [
+          891,
+          300
+        ]
+      ]
+    },
+    {
+      "name": "Sedani Beach",
+      "continent": "Sedani Island",
+      "region": "",
+      "difficulty": 6,
+      "clicks": [
+        [
+          489,
+          523
+        ],
+        [
+          522,
+          327
+        ]
+      ]
+    },
+    {
+      "name": "Sedani Pier",
+      "continent": "Sedani Island",
+      "region": "",
+      "difficulty": 6,
+      "clicks": [
+        [
+          489,
+          523
+        ],
+        [
+          667,
+          188
+        ]
+      ]
+    },
+    {
+      "name": "Sedani Coast",
+      "continent": "Sedani Island",
+      "region": "",
+      "difficulty": 7,
+      "clicks": [
+        [
+          489,
+          523
+        ],
+        [
+          773,
+          251
+        ]
+      ]
+    },
+    {
+      "name": "Sedani Shoreline",
+      "continent": "Sedani Island",
+      "region": "",
+      "difficulty": 3,
+      "clicks": [
+        [
+          489,
+          523
+        ],
+        [
+          719,
+          472
+        ]
+      ]
+    },
+    {
+      "name": "Sedani Point",
+      "continent": "Sedani Island",
+      "region": "",
+      "difficulty": 6,
+      "clicks": [
+        [
+          489,
+          523
+        ],
+        [
+          854,
+          423
+        ]
+      ]
+    },
+    {
+      "name": "Lake Sedani",
+      "continent": "Sedani Island",
+      "region": "",
+      "difficulty": 10,
+      "clicks": [
+        [
+          489,
+          523
+        ],
+        [
+          652,
+          363
+        ]
+      ]
+    },
+    {
+      "name": "Lake Vesuvio",
+      "continent": "Vesuvio Island",
+      "region": "",
+      "difficulty": 8,
+      "clicks": [
+        [
+          1087,
+          393
+        ],
+        [
+          682,
+          354
+        ]
+      ]
+    },
+    {
+      "name": "Vesuvio Beach",
+      "continent": "Vesuvio Island",
+      "region": "",
+      "difficulty": 3,
+      "clicks": [
+        [
+          1087,
+          393
+        ],
+        [
+          655,
+          505
+        ]
+      ]
+    },
+    {
+      "name": "Point Linguine",
+      "continent": "Vesuvio Island",
+      "region": "",
+      "difficulty": 3,
+      "clicks": [
+        [
+          1087,
+          393
+        ],
+        [
+          577,
+          300
+        ]
+      ]
+    },
+    {
+      "name": "Deep Shores",
+      "continent": "Vesuvio Island",
+      "region": "",
+      "difficulty": 10,
+      "clicks": [
+        [
+          1087,
+          393
+        ],
+        [
+          761,
+          254
+        ]
+      ]
+    }
+  ]
+}

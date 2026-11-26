@@ -1,0 +1,9 @@
+numpy>=2
+opencv-python-headless>=4.10
+PySide6>=6.7
+# Native packages: tesseract, xdotool, python-gobject, python-dbus,
+# gst-plugins-base, gst-plugin-pipewire, xdg-desktop-portal and your desktop's portal backend.
+mss>=10; sys_platform == "win32" or sys_platform == "darwin"
+pynput>=1.8; sys_platform == "win32" or sys_platform == "darwin"
+PyWinCtl>=0.4; sys_platform == "win32" or sys_platform == "darwin"
+pyobjc-framework-Quartz; sys_platform == "darwin"
